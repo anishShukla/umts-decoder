@@ -1,0 +1,24 @@
+{
+  "name": "umts-system-information-decoder",
+  "version": "1.0.0",
+  "description": "Lightweight UMTS MIB and SIB hex decoder (3GPP TS 25.331 oriented)",
+  "main": "umts_decoder.js",
+  "scripts": {
+    "example": "node example.js"
+  },
+  "keywords": [
+    "umts",
+    "3gpp",
+    "wcdma",
+    "mib",
+    "sib",
+    "sib1",
+    "decoder",
+    "rrc",
+    "system-information"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=12"
+  }
+}
